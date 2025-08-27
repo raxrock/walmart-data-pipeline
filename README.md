@@ -111,10 +111,11 @@ conda activate walmart-pipeline
 ```
 
 ### 2. Database Configuration
+ 
 ```bash
 # Configure database connection
 cp .env.example .env
-nano .env  # Add your PostgreSQL credentials
+nano .env  # Add your PostgreSQL credentials (Download the Data Files here https://1drv.ms/f/c/296c423058362afa/Emtyj9ZaNg9GhraXFaL3JoQBoNtoR3YtSyjw_-cdvD57-Q?e=sgjJa3)
 ```
 
 ### 3. Run the Pipeline
