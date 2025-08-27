@@ -1,0 +1,33 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak
+venv.bak
+
+# Data and Visualization Files
+data/
+visualizations/
+*.csv
+*.parquet
+*.png
+*.txt
+
+# Python
+*.py[cod]
+*_pb2.py
+*.so
+__pycache__/
+.python-version
+
+# Claude
+.claude/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
